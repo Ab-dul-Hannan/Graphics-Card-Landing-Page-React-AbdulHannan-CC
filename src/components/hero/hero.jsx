@@ -1,6 +1,6 @@
 import React from 'react'
 import styles from './hero.module.css'
-import herocard from '../../images/herocardimgresized.png'
+import herocard from '../../assets/images/herocardimgresized.png'
 import { Snowflake, Zap, VolumeX } from 'lucide-react'
 
 const Hero = () => {
@@ -17,19 +17,19 @@ const Hero = () => {
             <div className={styles.specs}>
                 <div className={styles.specsInner}>
                     <div className={styles.specBox}>
-                        <Snowflake size={32} color='#1c1f24'/>
+                        <Snowflake size={32} color='#1c1f24' className={styles.icon}/>
                         <h4>Liquid Cooling</h4>
                         <p>Ultra-low temps</p>
                     </div>
 
                     <div className={styles.specBox}>
-                        <Zap size={32} color='#1c1f24'/>
+                        <Zap size={32} color='#1c1f24'className={styles.icon}/>
                         <h4>High Performance</h4>
                         <p>Next-gen power</p>
                     </div>
 
                     <div className={styles.specBox}>
-                        <VolumeX size={32} color='#1c1f24'/>
+                        <VolumeX size={32} color='#1c1f24' className={styles.icon}/>
                         <h4>Silent Build</h4>
                         <p>No noise</p>
                     </div>

@@ -108,12 +108,3 @@ npm start
 This project is licensed under the **MIT License**.
 
 ---
-
-### 🚀 Notes
-
-This project is ideal for:
-
-* UI/UX portfolio showcases
-* Product landing pages
-* Frontend practice with React & animations
-* Modern tech or hardware-themed websites
