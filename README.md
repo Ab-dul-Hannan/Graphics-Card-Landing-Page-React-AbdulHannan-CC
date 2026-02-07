@@ -25,7 +25,7 @@ This landing page includes:
 * Clean and centered layout
 * Modern UI suitable for product or tech showcases
 
-*(Add screenshots or a live demo link here)*
+*Live Demo: https://graphics-card-landing-page-react-ab.vercel.app/*
 
 ---
 
